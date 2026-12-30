@@ -525,9 +525,98 @@ footer a{color:rgba(244,239,230,.85)}
   .mobile-bar-primary:active{background:var(--gold-bright)}
   .mobile-bar-secondary{flex:1;background:transparent;color:var(--cream);border:1px solid rgba(244,239,230,.45)}
 }
+/* ---------- Pack mobile — vague 2 : premier écran, densité, tactile (mobile uniquement) ---------- */
+@media (max-width:860px){
+  /* 1 · Premier écran : étiquette nette, boutons dédoublonnés (la barre fixe porte déjà les 2 actions), photo visible dès l'ouverture */
+  .hero .label{flex-wrap:wrap;row-gap:4px;column-gap:12px;letter-spacing:.18em}
+  .hero .label::after{display:none}
+  .hero-actions{display:none}
+  .hero-top{padding-top:26px}
+  .hero-grid{margin-top:20px;padding-bottom:48px}
+  .hero-photo{margin-top:22px}
+  .hero-photo .plx img{height:320px}
+  .hero-sub{font-size:1rem}
+  /* 2 · Défilement plus court : respirations ramenées à ~60 px, photos secondaires plafonnées */
+  section{padding:60px 0}
+  .label{margin-bottom:24px}
+  .stats-band{padding:52px 0 56px}
+  .stats-head{margin-bottom:32px}
+  .offre-list{margin-top:44px}
+  .offre-row{padding:38px 0}
+  .offre.featured{padding:40px 22px}
+  .constat-grid{margin-top:36px}
+  .iso-block{margin-top:44px}
+  .iso-stats{margin-top:28px}
+  .iso-sub{margin-top:36px}
+  .quebec{margin-top:44px;padding:34px 26px}
+  .benef-grid{margin-top:40px}
+  .gestes{margin-top:48px;padding-top:36px}
+  .publics{margin-top:40px}
+  .orga{margin-top:36px}
+  .wide-photo{margin-top:40px}
+  .scene-wide{margin-top:36px}
+  .ordre{margin-top:36px}
+  .faq{margin-top:32px}
+  .scene-main img{height:330px}
+  .scene-wide .plx img{height:230px}
+  .valeur-photo .plx img{height:300px}
+  .auteur-photo .plx img{height:300px}
+  .wide-photo .plx img{height:230px}
+  .timer-card{padding:34px 22px}
+  .contact-card,.lettre-card{padding:28px 22px}
+  .honest{padding:28px 22px}
+  /* 3 · Confort tactile : zones de 44 px minimum, petits textes remontés d'un cran */
+  .link-arrow{min-height:44px;padding:8px 0}
+  .hero-offers a{min-height:48px;padding:14px 2px}
+  .foot-social a{display:inline-flex;align-items:center;min-height:44px;padding:10px 2px}
+  .foot-legal a{display:inline-flex;align-items:center;min-height:44px;padding:4px 0}
+  .contact-social a{min-height:48px}
+  .contact-email a{display:inline-flex;align-items:center;min-height:44px;padding:6px 0}
+  .credits,.scene-cap,.hero-photo figcaption,.valeur-photo figcaption{font-size:.88rem}
+  .iso-sources{font-size:.9rem}
+  .form-note,.lettre-note,.book-note{font-size:.9rem}
+  .field .field-err{font-size:.9rem}
+}
 @media (min-width:861px){
   /* Desktop : l'en-tête est sticky (position:sticky sur .nav) — le bouton or reste donc visible en permanence pendant le scroll */
   .nav-cta{flex:none}
+}
+/* ---------- Desktop : échelle réduite — le mobile ne change pas ---------- */
+@media (min-width:861px){
+  body{font-size:16.5px}
+  .wrap{max-width:1180px}
+  h2{font-size:clamp(2.2rem,4.2vw,3.5rem)}
+  section{padding:clamp(76px,8vw,108px) 0}
+  .hero-top{padding-top:56px}
+  .hero h1 .l1{font-size:clamp(3.6rem,9.5vw,8.2rem)}
+  .hero h1 .l2{font-size:clamp(2.1rem,5vw,4.3rem)}
+  .hero-grid{margin-top:48px;padding-bottom:72px}
+  .hero-promise{font-size:clamp(1.3rem,2vw,1.65rem)}
+  .hero-photo .plx img{height:clamp(380px,50vh,500px)}
+  .hero-photo .big-stat b{font-size:clamp(2.8rem,4.5vw,4.2rem)}
+  .hero-proof{padding:30px 0 64px}
+  .proof b{font-size:clamp(2.1rem,3.8vw,3.3rem)}
+  .stats-band{padding:56px 0 62px}
+  .stats-head h2{font-size:clamp(1.8rem,3.4vw,2.7rem)}
+  .stat b{font-size:clamp(1.9rem,3.2vw,2.8rem)}
+  .scene-main img{height:clamp(420px,56vh,540px)}
+  .scene-wide .plx img{height:clamp(260px,40vh,400px)}
+  .valeur-quote{font-size:clamp(1.65rem,3vw,2.4rem)}
+  .valeur-photo .plx img{height:clamp(360px,46vh,460px)}
+  .offre-list{margin-top:52px}
+  .offre-row{padding:42px 0}
+  .offre-idx{font-size:clamp(1.9rem,3vw,2.7rem)}
+  .offre-row h3{font-size:clamp(1.5rem,2.4vw,2rem)}
+  .quebec h3{font-size:clamp(1.6rem,2.8vw,2.2rem)}
+  .q-stat b{font-size:clamp(2.3rem,4vw,3.3rem)}
+  .iso-stat b{font-size:clamp(2rem,3.6vw,3rem)}
+  .iso-stat.long b{font-size:clamp(1.65rem,2.8vw,2.4rem)}
+  .benef .b-num{font-size:clamp(2.2rem,3.6vw,3rem)}
+  .auteur-quote{font-size:clamp(1.5rem,2.8vw,2.2rem)}
+  .auteur-photo .plx img{height:clamp(330px,44vh,440px)}
+  .wide-photo .plx img{height:clamp(260px,40vh,400px)}
+  .contact h2{font-size:clamp(2.5rem,5.5vw,4.4rem)}
+  .book{width:min(300px,84vw)}
 }
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto}
